@@ -1,13 +1,13 @@
 {
   "name": "Mesh",
   "gameMode": "Classic",
-  "description": "v1 - Dense bipartite diamond grid (16 zones); +10% spawn macro vs Ring. Co-op Classic. - Matrix-balanced economy.",
+  "description": "v1 - Dense bipartite diamond grid (16 zones); +10% spawn macro vs Ring. Co-op Classic. - Matrix-balanced economy. [ai-ease:n70]",
   "displayWinCondition": "win_condition_1",
   "sizeX": 240,
   "sizeZ": 240,
   "gameRules": {
-    "heroCountMin": 5,
-    "heroCountMax": 10,
+    "heroCountMin": 2,
+    "heroCountMax": 5,
     "heroCountIncrement": 1,
     "heroHireBan": false,
     "encounterHoles": false,
@@ -485,11 +485,11 @@
           "contentCountLimits": [
             "content_limits_spawn"
           ],
-          "guardedContentValue": 315000,
+          "guardedContentValue": 225000,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 28000,
+          "unguardedContentValue": 20000,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12600,
+          "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
           "guardMultiplier": 0.85,
           "diplomacyModifier": -0.5
@@ -630,11 +630,11 @@
           "contentCountLimits": [
             "content_limits_spawn"
           ],
-          "guardedContentValue": 315000,
+          "guardedContentValue": 225000,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 28000,
+          "unguardedContentValue": 20000,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12600,
+          "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
           "guardMultiplier": 0.85,
           "diplomacyModifier": -0.5
@@ -775,11 +775,11 @@
           "contentCountLimits": [
             "content_limits_spawn"
           ],
-          "guardedContentValue": 315000,
+          "guardedContentValue": 225000,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 28000,
+          "unguardedContentValue": 20000,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12600,
+          "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
           "guardMultiplier": 0.85,
           "diplomacyModifier": -0.5
@@ -920,11 +920,11 @@
           "contentCountLimits": [
             "content_limits_spawn"
           ],
-          "guardedContentValue": 315000,
+          "guardedContentValue": 225000,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 28000,
+          "unguardedContentValue": 20000,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12600,
+          "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
           "guardMultiplier": 0.85,
           "diplomacyModifier": -0.5
@@ -1063,11 +1063,11 @@
             "mandatory_content_spawn_ai_far"
           ],
           "contentCountLimits": "content_limits_spawn",
-          "guardedContentValue": 315000,
+          "guardedContentValue": 225000,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 28000,
+          "unguardedContentValue": 20000,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12600,
+          "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
           "guardMultiplier": 0.85,
           "diplomacyModifier": -0.5
@@ -1208,11 +1208,11 @@
           "contentCountLimits": [
             "content_limits_spawn"
           ],
-          "guardedContentValue": 315000,
+          "guardedContentValue": 225000,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 28000,
+          "unguardedContentValue": 20000,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12600,
+          "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
           "guardMultiplier": 0.85,
           "diplomacyModifier": -0.5
@@ -1342,11 +1342,11 @@
           "contentCountLimits": [
             "content_limits_treasure"
           ],
-          "guardedContentValue": 550750,
+          "guardedContentValue": 385525,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 25000,
+          "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12000,
+          "resourcesValue": 8400,
           "resourcesValuePerArea": 0,
           "diplomacyModifier": -0.5
         },
@@ -1475,11 +1475,11 @@
           "contentCountLimits": [
             "content_limits_connector"
           ],
-          "guardedContentValue": 549750,
+          "guardedContentValue": 384825,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 25000,
+          "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12000,
+          "resourcesValue": 8400,
           "resourcesValuePerArea": 0,
           "diplomacyModifier": -0.5
         },
@@ -1608,11 +1608,11 @@
           "contentCountLimits": [
             "content_limits_treasure"
           ],
-          "guardedContentValue": 549750,
+          "guardedContentValue": 384825,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 25000,
+          "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12000,
+          "resourcesValue": 8400,
           "resourcesValuePerArea": 0,
           "diplomacyModifier": -0.5
         },
@@ -1741,11 +1741,11 @@
           "contentCountLimits": [
             "content_limits_treasure"
           ],
-          "guardedContentValue": 549750,
+          "guardedContentValue": 384825,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 25000,
+          "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12000,
+          "resourcesValue": 8400,
           "resourcesValuePerArea": 0,
           "diplomacyModifier": -0.5
         },
@@ -1874,11 +1874,11 @@
           "contentCountLimits": [
             "content_limits_connector"
           ],
-          "guardedContentValue": 549750,
+          "guardedContentValue": 384825,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 25000,
+          "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12000,
+          "resourcesValue": 8400,
           "resourcesValuePerArea": 0,
           "diplomacyModifier": -0.5
         },
@@ -2007,11 +2007,11 @@
           "contentCountLimits": [
             "content_limits_treasure"
           ],
-          "guardedContentValue": 549750,
+          "guardedContentValue": 384825,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 25000,
+          "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12000,
+          "resourcesValue": 8400,
           "resourcesValuePerArea": 0,
           "diplomacyModifier": -0.5
         },
@@ -2140,11 +2140,11 @@
           "contentCountLimits": [
             "content_limits_treasure"
           ],
-          "guardedContentValue": 554312,
+          "guardedContentValue": 388018,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 25000,
+          "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12000,
+          "resourcesValue": 8400,
           "resourcesValuePerArea": 0,
           "diplomacyModifier": -0.5
         },
@@ -2273,11 +2273,11 @@
           "contentCountLimits": [
             "content_limits_connector"
           ],
-          "guardedContentValue": 549750,
+          "guardedContentValue": 384825,
           "guardedContentValuePerArea": 0,
-          "unguardedContentValue": 25000,
+          "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
-          "resourcesValue": 12000,
+          "resourcesValue": 8400,
           "resourcesValuePerArea": 0,
           "diplomacyModifier": -0.5
         }
@@ -2289,7 +2289,7 @@
           "to": "Magic-1",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 25000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2300,7 +2300,7 @@
           "to": "Connector-2",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 25000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2311,7 +2311,7 @@
           "to": "Deep-3",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 25000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2322,7 +2322,7 @@
           "to": "Magic-4",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 25000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2333,7 +2333,7 @@
           "to": "Connector-5",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 25000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2344,7 +2344,7 @@
           "to": "Deep-6",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 25000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2355,7 +2355,7 @@
           "to": "Magic-7",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 25000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2366,7 +2366,7 @@
           "to": "Connector-8",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 25000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2378,7 +2378,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2389,7 +2389,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2400,7 +2400,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2411,7 +2411,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2422,7 +2422,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2433,7 +2433,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2444,7 +2444,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2455,7 +2455,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2466,7 +2466,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2477,7 +2477,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2488,7 +2488,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2499,7 +2499,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2510,7 +2510,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 18750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2521,7 +2521,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2532,7 +2532,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2542,7 +2542,7 @@
           "to": "Magic-7",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2554,7 +2554,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2565,7 +2565,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2576,7 +2576,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2587,7 +2587,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2598,7 +2598,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2609,7 +2609,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2620,7 +2620,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2631,7 +2631,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 43750,
+          "guardValue": 50000,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         }
