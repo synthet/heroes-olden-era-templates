@@ -28,37 +28,37 @@
     {
       "sid": "boreal_call",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "jousting_range",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "petrified_memorial",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "point_of_balance",
       "variant": -1,
-      "guardValue": 7500
+      "guardValue": 9500
     },
     {
       "sid": "the_gorge",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "unforgotten_grave",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "ritual_pyre",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     }
   ],
   "variants": [
@@ -205,7 +205,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 18000,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -346,7 +346,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 18000,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -491,7 +491,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -636,7 +636,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -781,7 +781,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -926,7 +926,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -1069,7 +1069,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -1214,7 +1214,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 9000,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -1223,8 +1223,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardMultiplier": 0.85,
-          "guardWeeklyIncrement": 0.2,
+          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
           "guardReactionDistribution": [
             2,
             2,
@@ -1241,8 +1241,8 @@
                 "args": []
               },
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "poor_buildings_construction",
               "placement": "Uniform"
             }
@@ -1356,8 +1356,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardMultiplier": 0.85,
-          "guardWeeklyIncrement": 0.2,
+          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
           "guardReactionDistribution": [
             2,
             2,
@@ -1374,8 +1374,8 @@
                 "args": []
               },
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Uniform"
             }
@@ -1489,8 +1489,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardMultiplier": 0.85,
-          "guardWeeklyIncrement": 0.2,
+          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
           "guardReactionDistribution": [
             2,
             2,
@@ -1507,8 +1507,8 @@
                 "args": []
               },
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "siege_buildings_construction",
               "placement": "Uniform"
             }
@@ -1622,8 +1622,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardMultiplier": 0.85,
-          "guardWeeklyIncrement": 0.2,
+          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
           "guardReactionDistribution": [
             2,
             2,
@@ -1640,8 +1640,8 @@
                 "args": []
               },
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "poor_buildings_construction",
               "placement": "Uniform"
             }
@@ -1755,8 +1755,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardMultiplier": 0.85,
-          "guardWeeklyIncrement": 0.2,
+          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
           "guardReactionDistribution": [
             2,
             2,
@@ -1773,8 +1773,8 @@
                 "args": []
               },
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Uniform"
             }
@@ -1888,8 +1888,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardMultiplier": 0.85,
-          "guardWeeklyIncrement": 0.2,
+          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
           "guardReactionDistribution": [
             2,
             2,
@@ -1906,8 +1906,8 @@
                 "args": []
               },
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "siege_buildings_construction",
               "placement": "Uniform"
             }
@@ -2021,8 +2021,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardMultiplier": 0.85,
-          "guardWeeklyIncrement": 0.2,
+          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
           "guardReactionDistribution": [
             2,
             2,
@@ -2039,8 +2039,8 @@
                 "args": []
               },
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "poor_buildings_construction",
               "placement": "Uniform"
             }
@@ -2154,8 +2154,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardMultiplier": 0.85,
-          "guardWeeklyIncrement": 0.2,
+          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
           "guardReactionDistribution": [
             2,
             2,
@@ -2172,8 +2172,8 @@
                 "args": []
               },
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Uniform"
             }
@@ -2289,7 +2289,7 @@
           "to": "Magic-1",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2300,7 +2300,7 @@
           "to": "Connector-2",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2311,7 +2311,7 @@
           "to": "Deep-3",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2322,7 +2322,7 @@
           "to": "Magic-4",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2333,7 +2333,7 @@
           "to": "Connector-5",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2344,7 +2344,7 @@
           "to": "Deep-6",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2355,7 +2355,7 @@
           "to": "Magic-7",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2366,7 +2366,7 @@
           "to": "Connector-8",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2378,7 +2378,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2389,7 +2389,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2400,7 +2400,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2411,7 +2411,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2422,7 +2422,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2433,7 +2433,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2444,7 +2444,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2455,7 +2455,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2466,7 +2466,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2477,7 +2477,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2488,7 +2488,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2499,7 +2499,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2510,7 +2510,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2521,7 +2521,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2532,7 +2532,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2542,7 +2542,7 @@
           "to": "Magic-7",
           "connectionType": "Default",
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2554,7 +2554,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2565,7 +2565,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2576,7 +2576,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2587,7 +2587,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2598,7 +2598,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2609,7 +2609,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2620,7 +2620,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         },
@@ -2631,7 +2631,7 @@
           "connectionType": "Default",
           "simTurnSquad": true,
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false
         }
@@ -3425,15 +3425,6 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
-        },
-        {
-          "sid": "pandora_box",
-          "variant": 12,
-          "designatedEncounter": false
-        },
-        {
-          "sid": "mythic_scroll_box",
-          "variant": -1
         }
       ]
     },
@@ -3468,6 +3459,20 @@
         {
           "sid": "mana_well",
           "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
           "rules": [
             {
               "type": "Road",
@@ -3610,15 +3615,6 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
-        },
-        {
-          "sid": "pandora_box",
-          "variant": 12,
-          "designatedEncounter": false
-        },
-        {
-          "sid": "mythic_scroll_box",
-          "variant": -1
         }
       ]
     },
@@ -3653,6 +3649,20 @@
         {
           "sid": "troglodyte_throne",
           "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
           "rules": [
             {
               "type": "Road",
@@ -3795,15 +3805,6 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
-        },
-        {
-          "sid": "pandora_box",
-          "variant": 12,
-          "designatedEncounter": false
-        },
-        {
-          "sid": "mythic_scroll_box",
-          "variant": -1
         }
       ]
     },
@@ -3838,6 +3839,20 @@
         {
           "sid": "stables",
           "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
           "rules": [
             {
               "type": "Road",
@@ -4219,6 +4234,11 @@
           "sid": "flattering_mirror",
           "variant": -1,
           "maxCount": 0
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1,
+          "maxCount": 0
         }
       ]
     },
@@ -4463,7 +4483,7 @@
         {
           "sid": "pandora_box",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "tree_of_abundance",
@@ -4477,6 +4497,46 @@
         },
         {
           "sid": "flattering_mirror",
+          "variant": -1,
+          "maxCount": 0
+        },
+        {
+          "sid": "random_hire_1",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_2",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_3",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_4",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_5",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "random_hire_6",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "random_hire_7",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "mythic_scroll_box",
           "variant": -1,
           "maxCount": 0
         }
@@ -4723,7 +4783,7 @@
         {
           "sid": "pandora_box",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "tree_of_abundance",
@@ -4737,6 +4797,46 @@
         },
         {
           "sid": "flattering_mirror",
+          "variant": -1,
+          "maxCount": 0
+        },
+        {
+          "sid": "random_hire_1",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_2",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_3",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_4",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_5",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "random_hire_6",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "random_hire_7",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "mythic_scroll_box",
           "variant": -1,
           "maxCount": 0
         }
@@ -4983,7 +5083,7 @@
         {
           "sid": "pandora_box",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "tree_of_abundance",
@@ -4999,10 +5099,56 @@
           "sid": "flattering_mirror",
           "variant": -1,
           "maxCount": 0
+        },
+        {
+          "sid": "random_hire_1",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_2",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_3",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_4",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_5",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "random_hire_6",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "random_hire_7",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1,
+          "maxCount": 0
         }
       ]
     }
   ],
   "contentPools": [],
-  "contentLists": []
+  "contentLists": [],
+  "globalBans": {
+    "magics": [
+      "neutral_magic_shadow_form",
+      "neutral_magic_dimension_door"
+    ]
+  }
 }

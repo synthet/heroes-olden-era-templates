@@ -28,37 +28,37 @@
     {
       "sid": "boreal_call",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "jousting_range",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "petrified_memorial",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "point_of_balance",
       "variant": -1,
-      "guardValue": 7500
+      "guardValue": 9500
     },
     {
       "sid": "the_gorge",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "unforgotten_grave",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     },
     {
       "sid": "ritual_pyre",
       "variant": -1,
-      "guardValue": 6000
+      "guardValue": 7500
     }
   ],
   "variants": [
@@ -178,7 +178,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 13500,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -274,7 +274,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 6750,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -370,7 +370,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 6750,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -466,7 +466,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 6750,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -562,7 +562,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 13500,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -658,7 +658,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 6750,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -754,7 +754,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 6750,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -850,7 +850,7 @@
           "unguardedContentValuePerArea": 0,
           "resourcesValue": 6750,
           "resourcesValuePerArea": 0,
-          "guardMultiplier": 0.85,
+          "guardMultiplier": 1.0,
           "diplomacyModifier": -0.5
         },
         {
@@ -859,8 +859,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 0.85,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.0,
           "guardReactionDistribution": [
             2,
             2,
@@ -870,23 +870,7 @@
             0
           ],
           "diplomacyModifier": -0.5,
-          "mainObjects": [
-            {
-              "type": "AbandonedOutpost",
-              "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
-              "buildingsConstructionSid": "medium_buildings_construction",
-              "placement": "Center",
-              "faction": {
-                "type": "Match",
-                "args": [
-                  "0",
-                  "Spawn-A"
-                ]
-              }
-            }
-          ],
+          "mainObjects": [],
           "zoneBiome": {
             "type": "MatchZone",
             "args": [
@@ -909,10 +893,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -924,10 +905,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -965,8 +943,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.15,
           "guardReactionDistribution": [
             2,
             2,
@@ -980,8 +958,8 @@
             {
               "type": "AbandonedOutpost",
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Center",
               "faction": {
@@ -1071,8 +1049,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 0.85,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.0,
           "guardReactionDistribution": [
             2,
             2,
@@ -1082,23 +1060,7 @@
             0
           ],
           "diplomacyModifier": -0.5,
-          "mainObjects": [
-            {
-              "type": "AbandonedOutpost",
-              "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
-              "buildingsConstructionSid": "medium_buildings_construction",
-              "placement": "Center",
-              "faction": {
-                "type": "Match",
-                "args": [
-                  "0",
-                  "Spawn-B"
-                ]
-              }
-            }
-          ],
+          "mainObjects": [],
           "zoneBiome": {
             "type": "MatchZone",
             "args": [
@@ -1121,10 +1083,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -1136,10 +1095,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -1177,8 +1133,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.15,
           "guardReactionDistribution": [
             2,
             2,
@@ -1192,8 +1148,8 @@
             {
               "type": "AbandonedOutpost",
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Center",
               "faction": {
@@ -1283,8 +1239,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 0.85,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.0,
           "guardReactionDistribution": [
             2,
             2,
@@ -1294,23 +1250,7 @@
             0
           ],
           "diplomacyModifier": -0.5,
-          "mainObjects": [
-            {
-              "type": "AbandonedOutpost",
-              "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
-              "buildingsConstructionSid": "medium_buildings_construction",
-              "placement": "Center",
-              "faction": {
-                "type": "Match",
-                "args": [
-                  "0",
-                  "Spawn-C"
-                ]
-              }
-            }
-          ],
+          "mainObjects": [],
           "zoneBiome": {
             "type": "MatchZone",
             "args": [
@@ -1333,10 +1273,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -1348,10 +1285,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -1389,8 +1323,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.15,
           "guardReactionDistribution": [
             2,
             2,
@@ -1404,8 +1338,8 @@
             {
               "type": "AbandonedOutpost",
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Center",
               "faction": {
@@ -1495,8 +1429,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 0.85,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.0,
           "guardReactionDistribution": [
             2,
             2,
@@ -1506,23 +1440,7 @@
             0
           ],
           "diplomacyModifier": -0.5,
-          "mainObjects": [
-            {
-              "type": "AbandonedOutpost",
-              "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
-              "buildingsConstructionSid": "medium_buildings_construction",
-              "placement": "Center",
-              "faction": {
-                "type": "Match",
-                "args": [
-                  "0",
-                  "Spawn-D"
-                ]
-              }
-            }
-          ],
+          "mainObjects": [],
           "zoneBiome": {
             "type": "MatchZone",
             "args": [
@@ -1545,10 +1463,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -1560,10 +1475,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -1601,8 +1513,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.15,
           "guardReactionDistribution": [
             2,
             2,
@@ -1616,8 +1528,8 @@
             {
               "type": "AbandonedOutpost",
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Center",
               "faction": {
@@ -1707,8 +1619,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 0.85,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.0,
           "guardReactionDistribution": [
             2,
             2,
@@ -1718,23 +1630,7 @@
             0
           ],
           "diplomacyModifier": -0.5,
-          "mainObjects": [
-            {
-              "type": "AbandonedOutpost",
-              "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
-              "buildingsConstructionSid": "medium_buildings_construction",
-              "placement": "Center",
-              "faction": {
-                "type": "Match",
-                "args": [
-                  "0",
-                  "Spawn-E"
-                ]
-              }
-            }
-          ],
+          "mainObjects": [],
           "zoneBiome": {
             "type": "MatchZone",
             "args": [
@@ -1757,10 +1653,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -1772,10 +1665,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -1813,8 +1703,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.15,
           "guardReactionDistribution": [
             2,
             2,
@@ -1828,8 +1718,8 @@
             {
               "type": "AbandonedOutpost",
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Center",
               "faction": {
@@ -1919,8 +1809,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 0.85,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.0,
           "guardReactionDistribution": [
             2,
             2,
@@ -1930,23 +1820,7 @@
             0
           ],
           "diplomacyModifier": -0.5,
-          "mainObjects": [
-            {
-              "type": "AbandonedOutpost",
-              "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
-              "buildingsConstructionSid": "medium_buildings_construction",
-              "placement": "Center",
-              "faction": {
-                "type": "Match",
-                "args": [
-                  "0",
-                  "Spawn-F"
-                ]
-              }
-            }
-          ],
+          "mainObjects": [],
           "zoneBiome": {
             "type": "MatchZone",
             "args": [
@@ -1969,10 +1843,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -1984,10 +1855,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -2025,8 +1893,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.15,
           "guardReactionDistribution": [
             2,
             2,
@@ -2040,8 +1908,8 @@
             {
               "type": "AbandonedOutpost",
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Center",
               "faction": {
@@ -2131,8 +1999,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 0.85,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.0,
           "guardReactionDistribution": [
             2,
             2,
@@ -2142,23 +2010,7 @@
             0
           ],
           "diplomacyModifier": -0.5,
-          "mainObjects": [
-            {
-              "type": "AbandonedOutpost",
-              "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
-              "buildingsConstructionSid": "medium_buildings_construction",
-              "placement": "Center",
-              "faction": {
-                "type": "Match",
-                "args": [
-                  "0",
-                  "Spawn-G"
-                ]
-              }
-            }
-          ],
+          "mainObjects": [],
           "zoneBiome": {
             "type": "MatchZone",
             "args": [
@@ -2181,10 +2033,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -2196,10 +2045,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -2237,8 +2083,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.15,
           "guardReactionDistribution": [
             2,
             2,
@@ -2252,8 +2098,8 @@
             {
               "type": "AbandonedOutpost",
               "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 12500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Center",
               "faction": {
@@ -2343,8 +2189,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 0.85,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.0,
           "guardReactionDistribution": [
             2,
             2,
@@ -2354,23 +2200,7 @@
             0
           ],
           "diplomacyModifier": -0.5,
-          "mainObjects": [
-            {
-              "type": "AbandonedOutpost",
-              "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
-              "buildingsConstructionSid": "medium_buildings_construction",
-              "placement": "Center",
-              "faction": {
-                "type": "Match",
-                "args": [
-                  "0",
-                  "Spawn-H"
-                ]
-              }
-            }
-          ],
+          "mainObjects": [],
           "zoneBiome": {
             "type": "MatchZone",
             "args": [
@@ -2393,10 +2223,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -2408,10 +2235,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -2449,8 +2273,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 1.0,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.15,
           "guardReactionDistribution": [
             2,
             2,
@@ -2460,23 +2284,7 @@
             0
           ],
           "diplomacyModifier": -0.5,
-          "mainObjects": [
-            {
-              "type": "AbandonedOutpost",
-              "guardChance": 1.0,
-              "guardValue": 10000,
-              "guardWeeklyIncrement": 0.2,
-              "buildingsConstructionSid": "medium_buildings_construction",
-              "placement": "Center",
-              "faction": {
-                "type": "Match",
-                "args": [
-                  "0",
-                  "Spawn-H"
-                ]
-              }
-            }
-          ],
+          "mainObjects": [],
           "zoneBiome": {
             "type": "MatchZone",
             "args": [
@@ -2499,10 +2307,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -2514,10 +2319,7 @@
             {
               "type": "Stone",
               "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
+                "type": "Crossroads"
               },
               "to": {
                 "type": "Connection",
@@ -2555,8 +2357,8 @@
           "layout": "zone_layout_center",
           "guardCutoffValue": 1500,
           "guardRandomization": 0.05,
-          "guardWeeklyIncrement": 0.2,
-          "guardMultiplier": 1.6,
+          "guardWeeklyIncrement": 0.25,
+          "guardMultiplier": 1.5,
           "guardReactionDistribution": [
             2,
             2,
@@ -2570,8 +2372,8 @@
             {
               "type": "AbandonedOutpost",
               "guardChance": 1.0,
-              "guardValue": 30000,
-              "guardWeeklyIncrement": 0.2,
+              "guardValue": 37500,
+              "guardWeeklyIncrement": 0.25,
               "buildingsConstructionSid": "siege_buildings_construction",
               "placement": "Center"
             }
@@ -2731,7 +2533,7 @@
           "to": "Outer-A",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2742,7 +2544,7 @@
           "to": "Inner-A",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 65000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2753,7 +2555,7 @@
           "to": "Center",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 85000,
+          "guardValue": 110500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2764,7 +2566,7 @@
           "to": "Outer-B",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 172500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2775,7 +2577,7 @@
           "to": "Inner-B",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2786,7 +2588,7 @@
           "to": "Center",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2797,7 +2599,7 @@
           "to": "Outer-C",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 172500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2808,7 +2610,7 @@
           "to": "Inner-C",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2819,7 +2621,7 @@
           "to": "Center",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2830,7 +2632,7 @@
           "to": "Outer-D",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 172500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2841,7 +2643,7 @@
           "to": "Inner-D",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2852,7 +2654,7 @@
           "to": "Center",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2863,7 +2665,7 @@
           "to": "Outer-E",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 25000,
+          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2874,7 +2676,7 @@
           "to": "Inner-E",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 50000,
+          "guardValue": 65000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2885,7 +2687,7 @@
           "to": "Center",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 85000,
+          "guardValue": 110500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2896,7 +2698,7 @@
           "to": "Outer-F",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 172500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2907,7 +2709,7 @@
           "to": "Inner-F",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2918,7 +2720,7 @@
           "to": "Center",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2929,7 +2731,7 @@
           "to": "Outer-G",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 172500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2940,7 +2742,7 @@
           "to": "Inner-G",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2951,7 +2753,7 @@
           "to": "Center",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2962,7 +2764,7 @@
           "to": "Outer-H",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 172500,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2973,7 +2775,7 @@
           "to": "Inner-H",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -2984,7 +2786,7 @@
           "to": "Center",
           "connectionType": "Direct",
           "road": true,
-          "guardValue": 150000,
+          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -3273,14 +3075,6 @@
           "variant": 1
         },
         {
-          "sid": "dragon_utopia",
-          "variant": 1
-        },
-        {
-          "sid": "dragon_utopia",
-          "variant": 3
-        },
-        {
           "sid": "watchtower",
           "isMine": false,
           "isGuarded": false,
@@ -3305,16 +3099,26 @@
         {
           "sid": "mana_well",
           "isGuarded": false
+        },
+        {
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
         }
       ]
     },
     {
       "name": "mandatory_content_outer_1",
       "content": [
-        {
-          "sid": "dragon_utopia",
-          "variant": -1
-        },
         {
           "sid": "mine_gemstones",
           "isMine": true
@@ -3407,25 +3211,12 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
-        },
-        {
-          "sid": "pandora_box",
-          "variant": 12,
-          "designatedEncounter": false
-        },
-        {
-          "sid": "mythic_scroll_box",
-          "variant": -1
         }
       ]
     },
     {
       "name": "mandatory_content_outer_2",
       "content": [
-        {
-          "sid": "dragon_utopia",
-          "variant": -1
-        },
         {
           "sid": "mine_crystals",
           "isMine": true
@@ -3526,10 +3317,6 @@
       "name": "mandatory_content_outer_3",
       "content": [
         {
-          "sid": "dragon_utopia",
-          "variant": -1
-        },
-        {
           "sid": "mine_mercury",
           "isMine": true
         },
@@ -3628,10 +3415,6 @@
     {
       "name": "mandatory_content_outer_4",
       "content": [
-        {
-          "sid": "dragon_utopia",
-          "variant": 0
-        },
         {
           "sid": "mine_gemstones",
           "isMine": true
@@ -3749,16 +3532,26 @@
         {
           "sid": "alchemy_lab",
           "isMine": true
+        },
+        {
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
         }
       ]
     },
     {
       "name": "mandatory_content_outer_5",
       "content": [
-        {
-          "sid": "dragon_utopia",
-          "variant": 1
-        },
         {
           "sid": "mine_crystals",
           "isMine": true
@@ -3858,10 +3651,6 @@
       "name": "mandatory_content_outer_6",
       "content": [
         {
-          "sid": "dragon_utopia",
-          "variant": 2
-        },
-        {
           "sid": "mine_mercury",
           "isMine": true
         },
@@ -3946,10 +3735,6 @@
     {
       "name": "mandatory_content_outer_7",
       "content": [
-        {
-          "sid": "dragon_utopia",
-          "variant": 3
-        },
         {
           "sid": "mine_gemstones",
           "isMine": true
@@ -4042,25 +3827,12 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
-        },
-        {
-          "sid": "pandora_box",
-          "variant": 12,
-          "designatedEncounter": false
-        },
-        {
-          "sid": "mythic_scroll_box",
-          "variant": -1
         }
       ]
     },
     {
       "name": "mandatory_content_outer_8",
       "content": [
-        {
-          "sid": "unstable_ruins",
-          "variant": 0
-        },
         {
           "sid": "alchemy_lab",
           "isMine": true
@@ -4090,6 +3862,20 @@
               "weight": 1
             }
           ]
+        },
+        {
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
         }
       ]
     },
@@ -4106,6 +3892,20 @@
         {
           "sid": "the_gorge",
           "isGuarded": true,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
           "rules": [
             {
               "type": "Road",
@@ -4947,6 +4747,11 @@
           "sid": "flattering_mirror",
           "variant": -1,
           "maxCount": 0
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1,
+          "maxCount": 0
         }
       ]
     },
@@ -4956,12 +4761,12 @@
         {
           "sid": "random_hire_3",
           "variant": -1,
-          "maxCount": 2
+          "maxCount": 3
         },
         {
           "sid": "random_hire_4",
           "variant": -1,
-          "maxCount": 2
+          "maxCount": 3
         },
         {
           "sid": "random_hire_5",
@@ -5001,32 +4806,32 @@
         {
           "sid": "dragon_utopia",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "unstable_ruins",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "research_laboratory",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "mirage",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "wind_rose",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "pandora_box",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "tree_of_abundance",
@@ -5202,6 +5007,31 @@
           "sid": "wise_owl",
           "variant": -1,
           "maxCount": 1
+        },
+        {
+          "sid": "random_hire_1",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_2",
+          "variant": -1,
+          "maxCount": 3
+        },
+        {
+          "sid": "random_hire_6",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "random_hire_7",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1,
+          "maxCount": 0
         }
       ]
     },
@@ -5416,17 +5246,17 @@
         {
           "sid": "dragon_utopia",
           "variant": -1,
-          "maxCount": 4
+          "maxCount": 1
         },
         {
           "sid": "unstable_ruins",
           "variant": -1,
-          "maxCount": 2
+          "maxCount": 1
         },
         {
           "sid": "research_laboratory",
           "variant": -1,
-          "maxCount": 2
+          "maxCount": 1
         },
         {
           "sid": "mirage",
@@ -5436,12 +5266,12 @@
         {
           "sid": "wind_rose",
           "variant": -1,
-          "maxCount": 1
+          "maxCount": 0
         },
         {
           "sid": "pandora_box",
           "variant": -1,
-          "maxCount": 2
+          "maxCount": 1
         },
         {
           "sid": "tree_of_abundance",
@@ -5457,10 +5287,56 @@
           "sid": "flattering_mirror",
           "variant": -1,
           "maxCount": 1
+        },
+        {
+          "sid": "random_hire_1",
+          "variant": -1,
+          "maxCount": 4
+        },
+        {
+          "sid": "random_hire_2",
+          "variant": -1,
+          "maxCount": 4
+        },
+        {
+          "sid": "random_hire_3",
+          "variant": -1,
+          "maxCount": 4
+        },
+        {
+          "sid": "random_hire_4",
+          "variant": -1,
+          "maxCount": 4
+        },
+        {
+          "sid": "random_hire_5",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "random_hire_6",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "random_hire_7",
+          "variant": -1,
+          "maxCount": 2
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1,
+          "maxCount": 1
         }
       ]
     }
   ],
   "contentPools": [],
-  "contentLists": []
+  "contentLists": [],
+  "globalBans": {
+    "magics": [
+      "neutral_magic_shadow_form",
+      "neutral_magic_dimension_door"
+    ]
+  }
 }
