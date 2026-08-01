@@ -1,7 +1,7 @@
 {
   "name": "Double Ring",
   "gameMode": "Classic",
-  "description": "v1 - 4-regular K4 necklace (prism Y16 + sector diagonals): outer spawn/buffer ring + inner typed lean/rich ring + spokes + diagonals; every zone degree 4 (32 zones / 64 Direct). Co-op Classic. - Matrix-balanced economy. [ai-ease:n70]",
+  "description": "v2 - Double Ring with private Buffer leaves (no rival Buffer hop-2); inner typed ring + spokes + sector diagonals (32 zones). Co-op Classic.",
   "displayWinCondition": "win_condition_1",
   "sizeX": 240,
   "sizeZ": 240,
@@ -149,37 +149,7 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-H-Spawn-A"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Spoke-Spawn-A-Might-A"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-A-Magic-1"
                 ]
               }
             }
@@ -275,21 +245,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-A-Spawn-B"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Outer-Spawn-B-Buffer-B"
                 ]
               }
@@ -306,21 +261,6 @@
                 "type": "Connection",
                 "args": [
                   "Spoke-Spawn-B-Side-B"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-B-Connector-2"
                 ]
               }
             }
@@ -420,21 +360,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-B-Spawn-C"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Outer-Spawn-C-Buffer-C"
                 ]
               }
@@ -451,21 +376,6 @@
                 "type": "Connection",
                 "args": [
                   "Spoke-Spawn-C-Outer-C"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-C-Deep-3"
                 ]
               }
             }
@@ -565,21 +475,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-C-Spawn-D"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Outer-Spawn-D-Buffer-D"
                 ]
               }
@@ -596,21 +491,6 @@
                 "type": "Connection",
                 "args": [
                   "Spoke-Spawn-D-Might-D"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-D-Magic-4"
                 ]
               }
             }
@@ -710,21 +590,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-D-Spawn-E"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Outer-Spawn-E-Buffer-E"
                 ]
               }
@@ -741,21 +606,6 @@
                 "type": "Connection",
                 "args": [
                   "Spoke-Spawn-E-Side-E"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-E-Connector-5"
                 ]
               }
             }
@@ -855,21 +705,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-E-Spawn-F"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Outer-Spawn-F-Buffer-F"
                 ]
               }
@@ -886,21 +721,6 @@
                 "type": "Connection",
                 "args": [
                   "Spoke-Spawn-F-Outer-F"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-F-Deep-6"
                 ]
               }
             }
@@ -1000,21 +820,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-F-Spawn-G"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Outer-Spawn-G-Buffer-G"
                 ]
               }
@@ -1031,21 +836,6 @@
                 "type": "Connection",
                 "args": [
                   "Spoke-Spawn-G-Might-G"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-G-Magic-7"
                 ]
               }
             }
@@ -1143,21 +933,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-G-Spawn-H"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Outer-Spawn-H-Buffer-H"
                 ]
               }
@@ -1174,21 +949,6 @@
                 "type": "Connection",
                 "args": [
                   "Spoke-Spawn-H-Side-H"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-H-Connector-8"
                 ]
               }
             }
@@ -1262,18 +1022,6 @@
                 "type": "Connection",
                 "args": [
                   "Outer-Spawn-A-Buffer-A"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Outer-Buffer-A-Spawn-B"
                 ]
               }
             },
@@ -1381,18 +1129,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-B-Spawn-C"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Spoke-Buffer-B-Connector-2"
                 ]
               }
@@ -1478,18 +1214,6 @@
                 "type": "Connection",
                 "args": [
                   "Outer-Spawn-C-Buffer-C"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Outer-Buffer-C-Spawn-D"
                 ]
               }
             },
@@ -1597,18 +1321,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-D-Spawn-E"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Spoke-Buffer-D-Magic-4"
                 ]
               }
@@ -1694,18 +1406,6 @@
                 "type": "Connection",
                 "args": [
                   "Outer-Spawn-E-Buffer-E"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Outer-Buffer-E-Spawn-F"
                 ]
               }
             },
@@ -1813,18 +1513,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-F-Spawn-G"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Spoke-Buffer-F-Deep-6"
                 ]
               }
@@ -1921,18 +1609,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Outer-Buffer-G-Spawn-H"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Spoke-Buffer-G-Magic-7"
                 ]
               }
@@ -2018,18 +1694,6 @@
                 "type": "Connection",
                 "args": [
                   "Outer-Spawn-H-Buffer-H"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Outer-Buffer-H-Spawn-A"
                 ]
               }
             },
@@ -3113,21 +2777,6 @@
                   "Spoke-Buffer-A-Magic-1"
                 ]
               }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-A-Magic-1"
-                ]
-              }
             }
           ],
           "guardedContentPool": [
@@ -3222,18 +2871,6 @@
                 "type": "Connection",
                 "args": [
                   "Spoke-Buffer-B-Connector-2"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-B-Connector-2"
                 ]
               }
             }
@@ -3354,21 +2991,6 @@
                   "Spoke-Buffer-C-Deep-3"
                 ]
               }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-C-Deep-3"
-                ]
-              }
             }
           ],
           "guardedContentPool": [
@@ -3487,21 +3109,6 @@
                   "Spoke-Buffer-D-Magic-4"
                 ]
               }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-D-Magic-4"
-                ]
-              }
             }
           ],
           "guardedContentPool": [
@@ -3596,18 +3203,6 @@
                 "type": "Connection",
                 "args": [
                   "Spoke-Buffer-E-Connector-5"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-E-Connector-5"
                 ]
               }
             }
@@ -3728,21 +3323,6 @@
                   "Spoke-Buffer-F-Deep-6"
                 ]
               }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-F-Deep-6"
-                ]
-              }
             }
           ],
           "guardedContentPool": [
@@ -3861,21 +3441,6 @@
                   "Spoke-Buffer-G-Magic-7"
                 ]
               }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-G-Magic-7"
-                ]
-              }
             }
           ],
           "guardedContentPool": [
@@ -3972,18 +3537,6 @@
                   "Spoke-Buffer-H-Connector-8"
                 ]
               }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Diag-Spawn-H-Connector-8"
-                ]
-              }
             }
           ],
           "guardedContentPool": [
@@ -4023,34 +3576,12 @@
           "simTurnSquad": true
         },
         {
-          "name": "Outer-Buffer-A-Spawn-B",
-          "from": "Buffer-A",
-          "to": "Spawn-B",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 57500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
           "name": "Outer-Spawn-B-Buffer-B",
           "from": "Spawn-B",
           "to": "Buffer-B",
           "connectionType": "Direct",
           "road": true,
           "guardValue": 97500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
-          "name": "Outer-Buffer-B-Spawn-C",
-          "from": "Buffer-B",
-          "to": "Spawn-C",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 172500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false,
           "simTurnSquad": true
@@ -4067,34 +3598,12 @@
           "simTurnSquad": true
         },
         {
-          "name": "Outer-Buffer-C-Spawn-D",
-          "from": "Buffer-C",
-          "to": "Spawn-D",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 97500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
           "name": "Outer-Spawn-D-Buffer-D",
           "from": "Spawn-D",
           "to": "Buffer-D",
           "connectionType": "Direct",
           "road": true,
           "guardValue": 57500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
-          "name": "Outer-Buffer-D-Spawn-E",
-          "from": "Buffer-D",
-          "to": "Spawn-E",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false,
           "simTurnSquad": true
@@ -4111,34 +3620,12 @@
           "simTurnSquad": true
         },
         {
-          "name": "Outer-Buffer-E-Spawn-F",
-          "from": "Buffer-E",
-          "to": "Spawn-F",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 57500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
           "name": "Outer-Spawn-F-Buffer-F",
           "from": "Spawn-F",
           "to": "Buffer-F",
           "connectionType": "Direct",
           "road": true,
           "guardValue": 97500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
-          "name": "Outer-Buffer-F-Spawn-G",
-          "from": "Buffer-F",
-          "to": "Spawn-G",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 172500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false,
           "simTurnSquad": true
@@ -4155,34 +3642,12 @@
           "simTurnSquad": true
         },
         {
-          "name": "Outer-Buffer-G-Spawn-H",
-          "from": "Buffer-G",
-          "to": "Spawn-H",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 97500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
           "name": "Outer-Spawn-H-Buffer-H",
           "from": "Spawn-H",
           "to": "Buffer-H",
           "connectionType": "Direct",
           "road": true,
           "guardValue": 57500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
-          "name": "Outer-Buffer-H-Spawn-A",
-          "from": "Buffer-H",
-          "to": "Spawn-A",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 28500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false,
           "simTurnSquad": true
@@ -4386,17 +3851,6 @@
           "simTurnSquad": true
         },
         {
-          "name": "Diag-Spawn-A-Magic-1",
-          "from": "Spawn-A",
-          "to": "Magic-1",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 28500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
           "name": "Diag-Buffer-A-Might-A",
           "from": "Buffer-A",
           "to": "Might-A",
@@ -4425,17 +3879,6 @@
           "connectionType": "Direct",
           "road": true,
           "guardValue": 106000,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
-          "name": "Diag-Spawn-B-Connector-2",
-          "from": "Spawn-B",
-          "to": "Connector-2",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 97500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false,
           "simTurnSquad": true
@@ -4474,17 +3917,6 @@
           "simTurnSquad": true
         },
         {
-          "name": "Diag-Spawn-C-Deep-3",
-          "from": "Spawn-C",
-          "to": "Deep-3",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 172500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
           "name": "Diag-Buffer-C-Outer-C",
           "from": "Buffer-C",
           "to": "Outer-C",
@@ -4513,17 +3945,6 @@
           "connectionType": "Direct",
           "road": true,
           "guardValue": 65000,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
-          "name": "Diag-Spawn-D-Magic-4",
-          "from": "Spawn-D",
-          "to": "Magic-4",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false,
           "simTurnSquad": true
@@ -4562,17 +3983,6 @@
           "simTurnSquad": true
         },
         {
-          "name": "Diag-Spawn-E-Connector-5",
-          "from": "Spawn-E",
-          "to": "Connector-5",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 28500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
           "name": "Diag-Buffer-E-Side-E",
           "from": "Buffer-E",
           "to": "Side-E",
@@ -4601,17 +4011,6 @@
           "connectionType": "Direct",
           "road": true,
           "guardValue": 110500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
-          "name": "Diag-Spawn-F-Deep-6",
-          "from": "Spawn-F",
-          "to": "Deep-6",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 97500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false,
           "simTurnSquad": true
@@ -4650,17 +4049,6 @@
           "simTurnSquad": true
         },
         {
-          "name": "Diag-Spawn-G-Magic-7",
-          "from": "Spawn-G",
-          "to": "Magic-7",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 172500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
           "name": "Diag-Buffer-G-Might-G",
           "from": "Buffer-G",
           "to": "Might-G",
@@ -4689,17 +4077,6 @@
           "connectionType": "Direct",
           "road": true,
           "guardValue": 62500,
-          "guardWeeklyIncrement": 0.15,
-          "guardEscape": false,
-          "simTurnSquad": true
-        },
-        {
-          "name": "Diag-Spawn-H-Connector-8",
-          "from": "Spawn-H",
-          "to": "Connector-8",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 57500,
           "guardWeeklyIncrement": 0.15,
           "guardEscape": false,
           "simTurnSquad": true
@@ -5505,6 +4882,15 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
+        },
+        {
+          "sid": "pandora_box",
+          "variant": 12,
+          "designatedEncounter": false
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1
         }
       ]
     },
@@ -5539,20 +4925,6 @@
         {
           "sid": "mana_well",
           "isGuarded": false,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
           "rules": [
             {
               "type": "Road",
@@ -5695,6 +5067,15 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
+        },
+        {
+          "sid": "pandora_box",
+          "variant": 12,
+          "designatedEncounter": false
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1
         }
       ]
     },
@@ -5738,6 +5119,50 @@
               "weight": 1
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "mandatory_content_deep_6",
+      "content": [
+        {
+          "sid": "stables",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "crystal_trail",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "mana_well",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
         },
         {
           "includeLists": [
@@ -5752,14 +5177,18 @@
               "weight": 1
             }
           ]
+        },
+        {
+          "sid": "random_item_epic",
+          "designatedEncounter": false
         }
       ]
     },
     {
-      "name": "mandatory_content_deep_6",
+      "name": "mandatory_content_magic_7",
       "content": [
         {
-          "sid": "altar_of_magic_2",
+          "sid": "altar_of_magic_3",
           "isGuarded": true,
           "rules": [
             {
@@ -5827,68 +5256,6 @@
       ]
     },
     {
-      "name": "mandatory_content_magic_7",
-      "content": [
-        {
-          "sid": "altar_of_magic_3",
-          "isGuarded": true,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "sid": "mana_well",
-          "isGuarded": false,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.05,
-              "targetMax": 0.15,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "sid": "mystical_tower",
-          "isGuarded": true,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "sid": "random_item_legendary",
-          "designatedEncounter": false
-        }
-      ]
-    },
-    {
       "name": "mandatory_content_connector_8",
       "content": [
         {
@@ -5919,20 +5286,6 @@
         {
           "sid": "stables",
           "isGuarded": false,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
           "rules": [
             {
               "type": "Road",
@@ -6014,20 +5367,6 @@
               "weight": 1
             }
           ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
         }
       ]
     },
@@ -6089,9 +5428,8 @@
           ]
         },
         {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
+          "sid": "wind_rose",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
@@ -6173,20 +5511,6 @@
               "weight": 1
             }
           ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
         }
       ]
     },
@@ -6250,20 +5574,6 @@
         {
           "sid": "tree_of_abundance",
           "isGuarded": false,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
           "rules": [
             {
               "type": "Road",
@@ -6345,20 +5655,6 @@
               "weight": 1
             }
           ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
         }
       ]
     },
@@ -6422,20 +5718,6 @@
         {
           "sid": "troglodyte_throne",
           "isGuarded": false,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
           "rules": [
             {
               "type": "Road",
@@ -6517,20 +5799,6 @@
               "weight": 1
             }
           ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
         }
       ]
     },
@@ -6592,9 +5860,8 @@
           ]
         },
         {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
+          "sid": "wind_rose",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
@@ -6737,8 +6004,21 @@
       "name": "mandatory_content_outer_c",
       "content": [
         {
-          "sid": "the_gorge",
-          "isGuarded": true,
+          "sid": "mirage",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "stables",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
@@ -6750,22 +6030,8 @@
           ]
         },
         {
-          "sid": "circle_of_life",
-          "isGuarded": true,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
+          "sid": "learning_stone",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
@@ -6943,20 +6209,6 @@
         {
           "sid": "alchemy_lab",
           "isMine": true
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
         }
       ]
     },
@@ -6964,7 +6216,7 @@
       "name": "mandatory_content_outer_f",
       "content": [
         {
-          "sid": "stables",
+          "sid": "mirage",
           "isGuarded": false,
           "rules": [
             {
@@ -6977,7 +6229,7 @@
           ]
         },
         {
-          "sid": "crystal_trail",
+          "sid": "stables",
           "isGuarded": false,
           "rules": [
             {
@@ -6990,7 +6242,7 @@
           ]
         },
         {
-          "sid": "mana_well",
+          "sid": "learning_stone",
           "isGuarded": false,
           "rules": [
             {
@@ -7089,7 +6341,7 @@
       "name": "mandatory_content_side_h",
       "content": [
         {
-          "sid": "altar_of_magic_3",
+          "sid": "boreal_call",
           "isGuarded": true,
           "rules": [
             {
@@ -7102,20 +6354,7 @@
           ]
         },
         {
-          "sid": "mana_well",
-          "isGuarded": false,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.05,
-              "targetMax": 0.15,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "sid": "mystical_tower",
+          "sid": "uncanny_rite",
           "isGuarded": true,
           "rules": [
             {
@@ -7142,7 +6381,7 @@
           ]
         },
         {
-          "sid": "random_item_legendary",
+          "sid": "random_item_epic",
           "designatedEncounter": false
         }
       ]

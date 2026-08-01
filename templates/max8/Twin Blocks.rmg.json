@@ -1,7 +1,7 @@
 {
   "name": "Twin Blocks",
   "gameMode": "Classic",
-  "description": "v1 - Twin dumbbell: 4x4 orthogonal ends with typed mids (Might/Magic/Side/Outer/Connector) + Buffer+Hub core; 4 mirrored mid-row interiors use unpredictable random-pool content; islands isolated except P1<->P2 Portal Treasure-A<->Treasure-G (150k). Co-op Classic - Matrix Standard. [ai-ease:n70]",
+  "description": "v3 - Twin dumbbell; leaf bridges cut for min spawn hops >=4; P1<->P2 Portal Treasure-N<->Treasure-R @150k. Co-op Classic.",
   "displayWinCondition": "win_condition_1",
   "sizeX": 240,
   "sizeZ": 240,
@@ -1065,21 +1065,6 @@
                   "Buffer-W-Treasure-A"
                 ]
               }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Side-W1-Treasure-A"
-                ]
-              }
             }
           ],
           "guardedContentPool": [
@@ -1092,12 +1077,12 @@
             "content_pool_general_resources_treasure_zone_poor"
           ],
           "mandatoryContent": [
-            "mandatory_content_treasure_1"
+            "mandatory_content_treasure_10"
           ],
           "contentCountLimits": [
             "content_limits_treasure"
           ],
-          "guardedContentValue": 385000,
+          "guardedContentValue": 416938,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
@@ -1150,18 +1135,6 @@
                 "type": "Connection",
                 "args": [
                   "Spawn-B-Outer-W1"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Magic-W1-Outer-W1"
                 ]
               }
             },
@@ -1257,18 +1230,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Magic-W1-Outer-W1"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Hub-W-Magic-W1"
                 ]
               }
@@ -1342,18 +1303,6 @@
                 "type": "Connection",
                 "args": [
                   "Spawn-D-Might-W1"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Magic-W2-Might-W1"
                 ]
               }
             },
@@ -1461,18 +1410,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Side-W1-Treasure-A"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Connector-W1-Side-W1"
                 ]
               }
@@ -1527,7 +1464,7 @@
               "guardChance": 1.0,
               "guardValue": 12500,
               "guardWeeklyIncrement": 0.25,
-              "buildingsConstructionSid": "siege_buildings_construction",
+              "buildingsConstructionSid": "poor_buildings_construction",
               "placement": "Center"
             }
           ],
@@ -1620,9 +1557,13 @@
           "resourcesContentPool": [
             "content_pool_general_resources_treasure_zone_poor"
           ],
-          "mandatoryContent": [],
-          "contentCountLimits": [],
-          "guardedContentValue": 550000,
+          "mandatoryContent": [
+            "mandatory_content_treasure_8"
+          ],
+          "contentCountLimits": [
+            "content_limits_treasure"
+          ],
+          "guardedContentValue": 577608,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 25000,
           "unguardedContentValuePerArea": 0,
@@ -1656,7 +1597,7 @@
               "guardChance": 1.0,
               "guardValue": 12500,
               "guardWeeklyIncrement": 0.25,
-              "buildingsConstructionSid": "poor_buildings_construction",
+              "buildingsConstructionSid": "medium_buildings_construction",
               "placement": "Center"
             }
           ],
@@ -1749,9 +1690,13 @@
           "resourcesContentPool": [
             "content_pool_general_resources_treasure_zone_poor"
           ],
-          "mandatoryContent": [],
-          "contentCountLimits": [],
-          "guardedContentValue": 550000,
+          "mandatoryContent": [
+            "mandatory_content_treasure_1"
+          ],
+          "contentCountLimits": [
+            "content_limits_treasure"
+          ],
+          "guardedContentValue": 574555,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 25000,
           "unguardedContentValuePerArea": 0,
@@ -1816,18 +1761,6 @@
                 "type": "Connection",
                 "args": [
                   "Magic-W2-Treasure-O"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Magic-W2-Might-W1"
                 ]
               }
             }
@@ -1911,18 +1844,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Connector-W1-Might-W2"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Connector-W1-Side-W1"
                 ]
               }
@@ -1955,7 +1876,7 @@
           "contentCountLimits": [
             "content_limits_connector"
           ],
-          "guardedContentValue": 650000,
+          "guardedContentValue": 650470,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 25000,
           "unguardedContentValuePerArea": 0,
@@ -2008,18 +1929,6 @@
                 "type": "Connection",
                 "args": [
                   "Spawn-C-Might-W2"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Connector-W1-Might-W2"
                 ]
               }
             },
@@ -2137,21 +2046,6 @@
                   "Buffer-E-Treasure-G"
                 ]
               }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "MainObject",
-                "args": [
-                  "0"
-                ]
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Side-E1-Treasure-G"
-                ]
-              }
             }
           ],
           "guardedContentPool": [
@@ -2164,12 +2058,12 @@
             "content_pool_general_resources_treasure_zone_poor"
           ],
           "mandatoryContent": [
-            "mandatory_content_treasure_1"
+            "mandatory_content_treasure_9"
           ],
           "contentCountLimits": [
             "content_limits_treasure"
           ],
-          "guardedContentValue": 385000,
+          "guardedContentValue": 390401,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 17500,
           "unguardedContentValuePerArea": 0,
@@ -2222,18 +2116,6 @@
                 "type": "Connection",
                 "args": [
                   "Spawn-F-Outer-E1"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Magic-E1-Outer-E1"
                 ]
               }
             },
@@ -2329,18 +2211,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Magic-E1-Outer-E1"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Hub-E-Magic-E1"
                 ]
               }
@@ -2414,18 +2284,6 @@
                 "type": "Connection",
                 "args": [
                   "Spawn-H-Might-E1"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Magic-E2-Might-E1"
                 ]
               }
             },
@@ -2533,18 +2391,6 @@
               "to": {
                 "type": "Connection",
                 "args": [
-                  "Side-E1-Treasure-G"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
                   "Connector-E1-Side-E1"
                 ]
               }
@@ -2599,7 +2445,7 @@
               "guardChance": 1.0,
               "guardValue": 12500,
               "guardWeeklyIncrement": 0.25,
-              "buildingsConstructionSid": "medium_buildings_construction",
+              "buildingsConstructionSid": "siege_buildings_construction",
               "placement": "Center"
             }
           ],
@@ -2692,9 +2538,13 @@
           "resourcesContentPool": [
             "content_pool_general_resources_treasure_zone_poor"
           ],
-          "mandatoryContent": [],
-          "contentCountLimits": [],
-          "guardedContentValue": 550000,
+          "mandatoryContent": [
+            "mandatory_content_treasure_6"
+          ],
+          "contentCountLimits": [
+            "content_limits_treasure"
+          ],
+          "guardedContentValue": 576434,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 25000,
           "unguardedContentValuePerArea": 0,
@@ -2728,7 +2578,7 @@
               "guardChance": 1.0,
               "guardValue": 12500,
               "guardWeeklyIncrement": 0.25,
-              "buildingsConstructionSid": "siege_buildings_construction",
+              "buildingsConstructionSid": "poor_buildings_construction",
               "placement": "Center"
             }
           ],
@@ -2821,9 +2671,13 @@
           "resourcesContentPool": [
             "content_pool_general_resources_treasure_zone_poor"
           ],
-          "mandatoryContent": [],
-          "contentCountLimits": [],
-          "guardedContentValue": 550000,
+          "mandatoryContent": [
+            "mandatory_content_treasure_5"
+          ],
+          "contentCountLimits": [
+            "content_limits_treasure"
+          ],
+          "guardedContentValue": 578078,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 25000,
           "unguardedContentValuePerArea": 0,
@@ -2888,18 +2742,6 @@
                 "type": "Connection",
                 "args": [
                   "Magic-E2-Treasure-S"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Magic-E2-Might-E1"
                 ]
               }
             }
@@ -2972,18 +2814,6 @@
                 "type": "Connection",
                 "args": [
                   "Spawn-E-Connector-E1"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Connector-E1-Might-E2"
                 ]
               }
             },
@@ -3080,18 +2910,6 @@
                 "type": "Connection",
                 "args": [
                   "Spawn-G-Might-E2"
-                ]
-              }
-            },
-            {
-              "type": "Stone",
-              "from": {
-                "type": "Crossroads"
-              },
-              "to": {
-                "type": "Connection",
-                "args": [
-                  "Connector-E1-Might-E2"
                 ]
               }
             },
@@ -3231,7 +3049,7 @@
           "contentCountLimits": [
             "content_limits_treasure"
           ],
-          "guardedContentValue": 550000,
+          "guardedContentValue": 548333,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 25000,
           "unguardedContentValuePerArea": 0,
@@ -3339,7 +3157,7 @@
           "contentCountLimits": [
             "content_limits_treasure"
           ],
-          "guardedContentValue": 550000,
+          "guardedContentValue": 548333,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 25000,
           "unguardedContentValuePerArea": 0,
@@ -3455,12 +3273,12 @@
             "content_pool_general_resources_treasure_zone_poor"
           ],
           "mandatoryContent": [
-            "mandatory_content_supertreasure_2"
+            "mandatory_content_supertreasure_7"
           ],
           "contentCountLimits": [
             "content_limits_supertreasure"
           ],
-          "guardedContentValue": 1000000,
+          "guardedContentValue": 1002000,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 20000,
           "unguardedContentValuePerArea": 0,
@@ -3576,12 +3394,12 @@
             "content_pool_general_resources_treasure_zone_poor"
           ],
           "mandatoryContent": [
-            "mandatory_content_supertreasure_1"
+            "mandatory_content_supertreasure_8"
           ],
           "contentCountLimits": [
             "content_limits_supertreasure"
           ],
-          "guardedContentValue": 1000000,
+          "guardedContentValue": 1002363,
           "guardedContentValuePerArea": 0,
           "unguardedContentValue": 20000,
           "unguardedContentValuePerArea": 0,
@@ -3768,17 +3586,6 @@
           "guardEscape": false
         },
         {
-          "name": "Magic-W1-Outer-W1",
-          "from": "Magic-W1",
-          "to": "Outer-W1",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 195000,
-          "guardWeeklyIncrement": 0.15,
-          "simTurnSquad": true,
-          "guardEscape": false
-        },
-        {
           "name": "Buffer-W-Treasure-A",
           "from": "Buffer-W",
           "to": "Treasure-A",
@@ -3823,28 +3630,6 @@
           "guardEscape": false
         },
         {
-          "name": "Connector-W1-Might-W2",
-          "from": "Connector-W1",
-          "to": "Might-W2",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 65000,
-          "guardWeeklyIncrement": 0.15,
-          "simTurnSquad": true,
-          "guardEscape": false
-        },
-        {
-          "name": "Side-W1-Treasure-A",
-          "from": "Side-W1",
-          "to": "Treasure-A",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 65000,
-          "guardWeeklyIncrement": 0.15,
-          "simTurnSquad": true,
-          "guardEscape": false
-        },
-        {
           "name": "Buffer-W-Outer-W1",
           "from": "Buffer-W",
           "to": "Outer-W1",
@@ -3862,17 +3647,6 @@
           "connectionType": "Direct",
           "road": true,
           "guardValue": 110500,
-          "guardWeeklyIncrement": 0.15,
-          "simTurnSquad": true,
-          "guardEscape": false
-        },
-        {
-          "name": "Magic-W2-Might-W1",
-          "from": "Magic-W2",
-          "to": "Might-W1",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -3906,17 +3680,6 @@
           "connectionType": "Direct",
           "road": true,
           "guardValue": 110500,
-          "guardWeeklyIncrement": 0.15,
-          "simTurnSquad": true,
-          "guardEscape": false
-        },
-        {
-          "name": "Magic-E1-Outer-E1",
-          "from": "Magic-E1",
-          "to": "Outer-E1",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -3966,28 +3729,6 @@
           "guardEscape": false
         },
         {
-          "name": "Connector-E1-Might-E2",
-          "from": "Connector-E1",
-          "to": "Might-E2",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 65000,
-          "guardWeeklyIncrement": 0.15,
-          "simTurnSquad": true,
-          "guardEscape": false
-        },
-        {
-          "name": "Side-E1-Treasure-G",
-          "from": "Side-E1",
-          "to": "Treasure-G",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 65000,
-          "guardWeeklyIncrement": 0.15,
-          "simTurnSquad": true,
-          "guardEscape": false
-        },
-        {
           "name": "Buffer-E-Outer-E1",
           "from": "Buffer-E",
           "to": "Outer-E1",
@@ -4005,17 +3746,6 @@
           "connectionType": "Direct",
           "road": true,
           "guardValue": 110500,
-          "guardWeeklyIncrement": 0.15,
-          "simTurnSquad": true,
-          "guardEscape": false
-        },
-        {
-          "name": "Magic-E2-Might-E1",
-          "from": "Magic-E2",
-          "to": "Might-E1",
-          "connectionType": "Direct",
-          "road": true,
-          "guardValue": 195000,
           "guardWeeklyIncrement": 0.15,
           "simTurnSquad": true,
           "guardEscape": false
@@ -4142,14 +3872,14 @@
           "guardEscape": false
         },
         {
-          "name": "Portal-Treasure-A-Treasure-G",
-          "from": "Treasure-A",
-          "to": "Treasure-G",
+          "name": "Portal-Treasure-N-Treasure-R",
+          "from": "Treasure-N",
+          "to": "Treasure-R",
           "connectionType": "Portal",
           "road": false,
           "simTurnSquad": true,
           "guardEscape": false,
-          "guardValue": 65000,
+          "guardValue": 150000,
           "guardWeeklyIncrement": 0.15,
           "portalPlacementRulesFrom": [
             {
@@ -4440,33 +4170,11 @@
       "name": "mandatory_content_treasure_1",
       "content": [
         {
-          "sid": "altar_of_magic_2",
-          "isGuarded": true,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
+          "sid": "mine_gemstones",
+          "isMine": true
         },
         {
-          "sid": "mana_well",
-          "isGuarded": false,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.05,
-              "targetMax": 0.15,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "sid": "mystical_tower",
+          "sid": "jousting_range",
           "isGuarded": true,
           "rules": [
             {
@@ -4493,8 +4201,18 @@
           ]
         },
         {
-          "sid": "random_item_legendary",
-          "designatedEncounter": false
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
         }
       ]
     },
@@ -4538,8 +4256,16 @@
       "name": "mandatory_content_treasure_3",
       "content": [
         {
-          "sid": "the_gorge",
-          "isGuarded": true,
+          "sid": "unstable_ruins",
+          "variant": 0
+        },
+        {
+          "sid": "alchemy_lab",
+          "isMine": true
+        },
+        {
+          "sid": "storage_dust",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
@@ -4551,8 +4277,8 @@
           ]
         },
         {
-          "sid": "circle_of_life",
-          "isGuarded": true,
+          "sid": "forge",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
@@ -4562,38 +4288,6 @@
               "weight": 1
             }
           ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "sid": "random_item_epic",
-          "designatedEncounter": false
         }
       ]
     },
@@ -4601,12 +4295,34 @@
       "name": "mandatory_content_treasure_6",
       "content": [
         {
-          "sid": "mine_crystals",
-          "isMine": true
+          "sid": "stables",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
         },
         {
-          "sid": "ritual_pyre",
-          "isGuarded": true,
+          "sid": "crystal_trail",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "mana_well",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
@@ -4832,12 +4548,21 @@
       "name": "mandatory_content_treasure_5",
       "content": [
         {
-          "sid": "mine_gemstones",
-          "isMine": true
+          "sid": "market",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
         },
         {
-          "sid": "petrified_memorial",
-          "isGuarded": true,
+          "sid": "storage_gold",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
@@ -5456,6 +5181,15 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
+        },
+        {
+          "sid": "pandora_box",
+          "variant": 12,
+          "designatedEncounter": false
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1
         }
       ]
     },
@@ -5518,6 +5252,15 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
+        },
+        {
+          "sid": "pandora_box",
+          "variant": 12,
+          "designatedEncounter": false
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1
         }
       ]
     },
@@ -5580,6 +5323,15 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
+        },
+        {
+          "sid": "pandora_box",
+          "variant": 12,
+          "designatedEncounter": false
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1
         }
       ]
     },
@@ -5642,6 +5394,15 @@
         {
           "sid": "random_item_legendary",
           "designatedEncounter": false
+        },
+        {
+          "sid": "pandora_box",
+          "variant": 12,
+          "designatedEncounter": false
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1
         }
       ]
     },
@@ -6185,20 +5946,6 @@
               "weight": 1
             }
           ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
         }
       ]
     },
@@ -6233,20 +5980,6 @@
         {
           "sid": "twilight_bloom",
           "isGuarded": false,
-          "rules": [
-            {
-              "type": "Road",
-              "args": [],
-              "targetMin": 0.15,
-              "targetMax": 0.3,
-              "weight": 1
-            }
-          ]
-        },
-        {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
           "rules": [
             {
               "type": "Road",
@@ -6317,9 +6050,8 @@
           ]
         },
         {
-          "includeLists": [
-            "content_list_building_random_hires_low_tier"
-          ],
+          "sid": "wind_rose",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
@@ -6401,11 +6133,337 @@
               "weight": 1
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "mandatory_content_treasure_9",
+      "content": [
+        {
+          "sid": "altar_of_magic_3",
+          "isGuarded": true,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "mana_well",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "mystical_tower",
+          "isGuarded": true,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
         },
         {
           "includeLists": [
             "content_list_building_random_hires_low_tier"
           ],
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "random_item_legendary",
+          "designatedEncounter": false
+        },
+        {
+          "sid": "pandora_box",
+          "variant": 12,
+          "designatedEncounter": false
+        },
+        {
+          "sid": "mythic_scroll_box",
+          "variant": -1
+        }
+      ]
+    },
+    {
+      "name": "mandatory_content_treasure_10",
+      "content": [
+        {
+          "sid": "mirage",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "stables",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "learning_stone",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "random_item_epic",
+          "designatedEncounter": false
+        }
+      ]
+    },
+    {
+      "name": "mandatory_content_treasure_8",
+      "content": [
+        {
+          "sid": "altar_of_magic_3",
+          "isGuarded": true,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "mana_well",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "includeLists": [
+            "content_list_building_random_hires_low_tier"
+          ],
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mandatory_content_supertreasure_7",
+      "content": [
+        {
+          "sid": "random_item_epic"
+        },
+        {
+          "sid": "alchemy_lab",
+          "isMine": true
+        },
+        {
+          "sid": "altar_of_magic_3",
+          "isGuarded": true,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "mana_well",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mandatory_content_supertreasure_8",
+      "content": [
+        {
+          "sid": "random_item_epic"
+        },
+        {
+          "sid": "market",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "mine_mercury",
+          "isMine": true
+        },
+        {
+          "sid": "storage_gold",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mandatory_content_connector_4",
+      "content": [
+        {
+          "sid": "market",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "mine_gemstones",
+          "isMine": true
+        },
+        {
+          "sid": "alchemy_lab",
+          "isMine": true
+        },
+        {
+          "sid": "mine_gemstones",
+          "isMine": true
+        },
+        {
+          "sid": "stables",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.15,
+              "targetMax": 0.3,
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mandatory_content_connector_5",
+      "content": [
+        {
+          "sid": "market",
+          "isGuarded": false,
+          "rules": [
+            {
+              "type": "Road",
+              "args": [],
+              "targetMin": 0.05,
+              "targetMax": 0.15,
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "sid": "mine_crystals",
+          "isMine": true
+        },
+        {
+          "sid": "alchemy_lab",
+          "isMine": true
+        },
+        {
+          "sid": "mine_crystals",
+          "isMine": true
+        },
+        {
+          "sid": "sacrificial_shrine",
+          "isGuarded": false,
           "rules": [
             {
               "type": "Road",
