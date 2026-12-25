@@ -1,4 +1,6 @@
-# Heroes Olden Era Map Templates
+<img src="assets/icon-256.png" width="96" height="96" alt="Olden Era Templates icon">
+
+# Olden Era Templates
 
 Random Map Generator (RMG) template files for **Heroes of Might and Magic: Olden Era**.
 
